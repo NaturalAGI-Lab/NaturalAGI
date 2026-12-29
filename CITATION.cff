@@ -12,6 +12,9 @@ authors:
 - family-names: "Parzhyn"
   given-names: "Yurii"
   orcid: "https://orcid.org/0000-0001-5727-1918"
+- family-names: "Perevoznyk"
+  given-names: "Kyrylo"
+  orcid: "https://orcid.org/0009-0009-2327-1501"
 version: 1.0.0
 date-released: 2024-03-16
 license: Apache-2.0
