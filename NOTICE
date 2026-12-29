@@ -1,0 +1,26 @@
+NaturalAGI
+Copyright 2023-2026 Kostiantyn Bokhan, Mykyta Lapin, Yurii Parzhyn,
+Kyrylo Perevoznyk, Vlad Trotsenko
+
+This product includes software and concept data developed by the NaturalAGI
+authors: https://github.com/NaturalAGI-Lab/NaturalAGI
+
+The method is described in:
+
+- Parzhyn Y., Lapin M., Bokhan K. A new approach to building energy models of
+  neural networks. Advanced Information Systems. 2025. Vol. 9, No. 4.
+  P. 100-119. https://doi.org/10.20998/2522-9052.2025.4.13
+- Lapin M., Bokhan K. Few-shot learning of a graph-based neural network model
+  without backpropagation. Management Information System and Devices. 2025.
+  No. 187. P. 103-122. https://doi.org/10.30837/0135-1710.2025.187.103
+- Lapin M., Parzhyn Y., Bokhan K., Perevoznyk K., Aleksandrova T. Invariant
+  structural learning: concept formation as hypergraph attractor dynamics.
+  Innovative Technologies and Scientific Solutions for Industries. 2026.
+  No. 2(36). P. 70-94. https://doi.org/10.30837/2522-9818.2026.2.070
+- Lapin M. Handwritten digit recognition with a traceable decision based on
+  graph concept attractors formed from a small number of examples. Management
+  Information System and Devices. 2026. No. 4(191). P. 79-94.
+  https://doi.org/10.30837/0135-1710.2026.191.079
+
+If you use this software or its results in research, please cite the repository
+and the relevant articles (see CITATION.cff).
