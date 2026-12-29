@@ -1,20 +1,92 @@
 cff-version: 1.2.0
-message: "If you use this software, datasets or research results, please cite it as below."
+message: "If you use this software, datasets or research results, please cite this repository and the relevant articles listed below."
+type: software
+title: "Natural AGI simulation tool"
 authors:
 - family-names: "Bokhan"
   given-names: "Kostiantyn"
   orcid: "https://orcid.org/0000-0003-3375-2527"
-- family-names: "Nikita"
-  given-names: "Lapin"
+- family-names: "Lapin"
+  given-names: "Mykyta"
   orcid: "https://orcid.org/0009-0003-6307-1172"
-- family-names: "Yurii"
-  given-names: "Parzhyn"
+- family-names: "Parzhyn"
+  given-names: "Yurii"
   orcid: "https://orcid.org/0000-0001-5727-1918"
-- family-names: "Vlad"
-  given-names: "Trotsenko"
-  orcid: "https://orcid.org/0000-0001-5727-1918"
-title: "Natural AGI simulation tool"
+- family-names: "Perevoznyk"
+  given-names: "Kyrylo"
+  orcid: "https://orcid.org/0009-0009-2327-1501"
 version: 1.0.0
-doi: 10.5281/zenodo.1234
 date-released: 2024-03-16
-url: "https://github.com/kbokh/NaturalAGI"
+license: Apache-2.0
+url: "https://github.com/NaturalAGI-Lab/NaturalAGI"
+repository-code: "https://github.com/NaturalAGI-Lab/NaturalAGI"
+references:
+- type: article
+  title: "A new approach to building energy models of neural networks"
+  authors:
+  - family-names: "Parzhyn"
+    given-names: "Yurii"
+    orcid: "https://orcid.org/0000-0001-5727-1918"
+  - family-names: "Lapin"
+    given-names: "Mykyta"
+    orcid: "https://orcid.org/0009-0003-6307-1172"
+  - family-names: "Bokhan"
+    given-names: "Kostiantyn"
+    orcid: "https://orcid.org/0000-0003-3375-2527"
+  journal: "Advanced Information Systems"
+  year: 2025
+  volume: "9"
+  issue: "4"
+  start: "100"
+  end: "119"
+  doi: 10.20998/2522-9052.2025.4.13
+- type: article
+  title: "Few-shot learning of a graph-based neural network model without backpropagation"
+  authors:
+  - family-names: "Lapin"
+    given-names: "Mykyta"
+    orcid: "https://orcid.org/0009-0003-6307-1172"
+  - family-names: "Bokhan"
+    given-names: "Kostiantyn"
+    orcid: "https://orcid.org/0000-0003-3375-2527"
+  journal: "Management Information System and Devices"
+  year: 2025
+  issue: "187"
+  start: "103"
+  end: "122"
+  doi: 10.30837/0135-1710.2025.187.103
+- type: article
+  title: "Invariant structural learning: concept formation as hypergraph attractor dynamics"
+  authors:
+  - family-names: "Lapin"
+    given-names: "Mykyta"
+    orcid: "https://orcid.org/0009-0003-6307-1172"
+  - family-names: "Parzhyn"
+    given-names: "Yurii"
+    orcid: "https://orcid.org/0000-0001-5727-1918"
+  - family-names: "Bokhan"
+    given-names: "Kostiantyn"
+    orcid: "https://orcid.org/0000-0003-3375-2527"
+  - family-names: "Perevoznyk"
+    given-names: "Kyrylo"
+    orcid: "https://orcid.org/0009-0009-2327-1501"
+  - family-names: "Aleksandrova"
+    given-names: "Tetiana"
+  journal: "Innovative Technologies and Scientific Solutions for Industries"
+  year: 2026
+  issue: "2(36)"
+  start: "70"
+  end: "94"
+  doi: 10.30837/2522-9818.2026.2.070
+- type: article
+  title: "Handwritten digit recognition with a traceable decision based on graph concept attractors formed from a small number of examples"
+  authors:
+  - family-names: "Lapin"
+    given-names: "Mykyta"
+    orcid: "https://orcid.org/0009-0003-6307-1172"
+  journal: "Management Information System and Devices"
+  year: 2026
+  issue: "4(191)"
+  start: "79"
+  end: "94"
+  doi: 10.30837/0135-1710.2026.191.079
